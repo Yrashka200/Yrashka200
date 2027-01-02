@@ -8,9 +8,6 @@
 
 I build useful tools, bots, and small projects that make everyday tasks easier.
 
-<a href="https://yrashka200-portfolio-website.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-7C6AFF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-</a>
 <a href="https://blog-yrashka.vercel.app/">
   <img src="https://img.shields.io/badge/Blog-7C6AFF?style=for-the-badge&logo=hashnode&logoColor=white" alt="Blog" />
 </a>
